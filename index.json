@@ -1,0 +1,92 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-apple",
+  "skill_count": 4,
+  "total_files": 4,
+  "total_bytes": 12265,
+  "categories": {
+    "apple": 4
+  },
+  "skills": [
+    {
+      "name": "apple-notes",
+      "description": "Manage Apple Notes via memo CLI: create, search, edit.",
+      "category": "apple",
+      "path": "skills/apple/apple-notes",
+      "skill_md": "skills/apple/apple-notes/SKILL.md",
+      "version": "1.0.1",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Notes",
+        "Apple",
+        "macOS",
+        "note-taking"
+      ],
+      "files": 1,
+      "bytes": 2394,
+      "dirs": []
+    },
+    {
+      "name": "apple-reminders",
+      "description": "Apple Reminders via remindctl: add, list, complete.",
+      "category": "apple",
+      "path": "skills/apple/apple-reminders",
+      "skill_md": "skills/apple/apple-reminders/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Reminders",
+        "tasks",
+        "todo",
+        "macOS",
+        "Apple"
+      ],
+      "files": 1,
+      "bytes": 3606,
+      "dirs": []
+    },
+    {
+      "name": "findmy",
+      "description": "Track Apple devices/AirTags via FindMy.app on macOS.",
+      "category": "apple",
+      "path": "skills/apple/findmy",
+      "skill_md": "skills/apple/findmy/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "FindMy",
+        "AirTag",
+        "location",
+        "tracking",
+        "macOS",
+        "Apple"
+      ],
+      "files": 1,
+      "bytes": 3823,
+      "dirs": []
+    },
+    {
+      "name": "imessage",
+      "description": "Send and receive iMessages/SMS via the imsg CLI on macOS.",
+      "category": "apple",
+      "path": "skills/apple/imessage",
+      "skill_md": "skills/apple/imessage/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "iMessage",
+        "SMS",
+        "messaging",
+        "macOS",
+        "Apple"
+      ],
+      "files": 1,
+      "bytes": 2442,
+      "dirs": []
+    }
+  ]
+}
